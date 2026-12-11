@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maya.net.au/sitemap.xml
