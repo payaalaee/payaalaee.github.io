@@ -557,14 +557,22 @@ code {
   .menu summary {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
+    width: 2.55rem;
+    height: 2.15rem;
     color: var(--ink);
     background: var(--bg-2);
     border: 1px solid var(--line);
     border-radius: 999px;
-    padding: 0.35rem 0.8rem;
-    font: inherit;
-    font-size: 0.85rem;
-    font-weight: 750;
+    padding: 0;
+  }
+  .menu-icon {
+    width: 0.95rem;
+    height: 0.62rem;
+    background:
+      linear-gradient(currentColor, currentColor) center top / 100% 1.5px no-repeat,
+      linear-gradient(currentColor, currentColor) center / 100% 1.5px no-repeat,
+      linear-gradient(currentColor, currentColor) center bottom / 100% 1.5px no-repeat;
   }
   .menu:not([open]) nav { display: none; }
   .menu[open] nav {
